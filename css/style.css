@@ -1,0 +1,17 @@
+#maze {
+  width: 900px;
+  height: 600px;
+  border: 3px solid #333;
+  display: block;
+  margin: 0 auto;
+  touch-action: none; /* スマホでの誤スクロール防止 */
+}
+
+#START {
+  position: absolute;
+  left: 350px;
+  top: 250px;
+  width: 200px;
+  cursor: pointer;
+  z-index: 10;
+}
